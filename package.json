@@ -20,7 +20,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "tfx-cli": "^0.24.2",
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.6.0",
+    "tfx-cli": "^0.24.2"
   }
 }
